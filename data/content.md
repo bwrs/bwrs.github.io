@@ -6,6 +6,8 @@ If you are hoping to submit details for a TCMS programme, please use [this form]
 
 ## Papers
 
+- [A note on hypergraph non-jumps](https://arxiv.org/abs/2612.05804), with Benjamin Gillott
+- [A canonical Euclidean Gallai theorem](https://arxiv.org/abs/2611.33136)
 - [The regular pentagon is canonically Ramsey](https://arxiv.org/abs/2608.19183)
 - [Products of simplices are canonically Ramsey](https://arxiv.org/abs/2607.15264)
 - [Cuboids are canonically Ramsey](https://arxiv.org/abs/2603.02189)
